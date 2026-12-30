@@ -1,3 +1,3 @@
 # Release check
 
-The harbour crane quillonfirst lifts containers.
+The glacier survey zephyrsecond measures ice.
