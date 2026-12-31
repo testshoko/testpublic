@@ -1,1 +1,0 @@
-Only the first branch has this note about saffron.
